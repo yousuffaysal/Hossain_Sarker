@@ -13,7 +13,7 @@ const NavItem: React.FC<NavItemProps> = ({ text, href, active }) => {
     <motion.a
       href={href}
       whileHover={{ scale: 1.1 }}
-      className={`text-white/80 hover:text-neon-blue transition-colors duration-300 ${active ? 'font-semibold text-neon-blue' : ''
+      className={`text-cream hover:text-mint transition-colors duration-300 ${active ? 'font-semibold text-mint' : ''
         }`}
     >
       {text}
