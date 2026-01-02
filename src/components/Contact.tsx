@@ -10,7 +10,7 @@ const Contact: React.FC = () => {
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Get In Touch</h2>
           <div className="w-24 h-1 bg-mint mx-auto"></div>
         </div>
-        
+
         <div className="max-w-4xl mx-auto">
           <div className="bg-white p-8 rounded-lg shadow-lg text-gray-800">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -22,8 +22,8 @@ const Contact: React.FC = () => {
                   <Phone className="text-mint" />
                 </div>
                 <h3 className="text-lg font-semibold text-navy mb-2">Phone</h3>
-                <a href="tel:+8801234567890" className="text-teal hover:text-navy transition-colors">
-                +880 1685648316 || +880 1736578225
+                <a href="https://wa.me/8801685648316" target="_blank" rel="noopener noreferrer" className="text-teal hover:text-navy transition-colors">
+                  +880 1685-648316
                 </a>
               </motion.div>
 

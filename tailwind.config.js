@@ -4,17 +4,28 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Montserrat', 'system-ui', 'sans-serif'],
+        display: ['Syne', 'sans-serif'],
+        body: ['Plus Jakarta Sans', 'sans-serif'],
       },
       colors: {
-        navy: '#2B4F76',
-        teal: '#6A9DAB',
-        mint: '#A6D8C9',
-        cream: '#F7F7DC',
+        cosmos: '#050505',
+        zinc: '#121212',
+        neon: {
+          blue: '#4cc9f0',
+          purple: '#7209b7',
+          pink: '#f72585'
+        }
       },
       animation: {
-        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'float': 'float 6s ease-in-out infinite',
+        'pulse-glow': 'input-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
       },
+      keyframes: {
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-20px)' },
+        },
+      }
     },
   },
   plugins: [],
